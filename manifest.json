@@ -1,7 +1,7 @@
 {
-	"id": "better-search-views",
-	"name": "Better Search Views",
-	"version": "0.3.1",
+	"id": "better-search-views-robert",
+	"name": "Better Search Views (Fork)",
+	"version": "0.3.2",
 	"minAppVersion": "1.14.0",
 	"description": "Outliner-like breadcrumb trees for search, backlinks and embedded queries.",
 	"author": "ivan-lednev",
